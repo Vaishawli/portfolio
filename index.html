@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Bevara Vaishawli — Information Technology student, Java developer and problem solver.">
+<title>Bevara Vaishawli | Developer Portfolio</title>
+<style>
+:root{--navy:#102a43;--blue:#0078d4;--cyan:#50e6ff;--ink:#243b53;--muted:#627d98;--pale:#eaf4fc;--line:#d9e6f2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,"Segoe UI",Arial,sans-serif;color:var(--ink);background:#f7fafd;line-height:1.65}
+.wrap{width:min(1080px,92%);margin:auto}a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav{height:66px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;color:var(--navy);font-size:1.1rem}.brand span{color:var(--blue)}
+.links{display:flex;gap:22px;color:var(--muted);font-size:.9rem}.links a:hover{color:var(--blue)}
+.hero{background:linear-gradient(120deg,#0b2239,#123e65 62%,#0067b8);color:white;padding:82px 0 72px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid #50e6ff55;border-radius:50%;right:-100px;top:-190px;box-shadow:0 0 0 45px #50e6ff0c,0 0 0 90px #50e6ff09}
+.eyebrow,.kicker{font-size:.76rem;font-weight:800;letter-spacing:.15em;text-transform:uppercase;color:var(--cyan)}
+h1{font-size:clamp(2.7rem,7vw,4.8rem);line-height:1.05;letter-spacing:-.045em;margin:14px 0}
+.hero p{max-width:700px;color:#e1effa;font-size:1.1rem}.actions{display:flex;gap:12px;flex-wrap:wrap;margin:25px 0}
+.btn{display:inline-block;padding:10px 17px;border:1px solid #ffffff88;border-radius:8px;color:white;font-weight:700}.btn.primary{background:white;color:#075b9b}
+.meta{display:flex;gap:10px 22px;flex-wrap:wrap;color:#d5e7f5;font-size:.9rem}.meta a{border-bottom:1px solid #83caff}
+section{padding:62px 0}.alt{background:#edf5fb}.kicker{color:var(--blue)}h2{color:var(--navy);font-size:2rem;line-height:1.2;margin:7px 0 20px}.intro{color:var(--muted);max-width:790px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.card{background:white;border:1px solid var(--line);border-radius:14px;padding:23px;box-shadow:0 8px 24px #102a4308}
+.card h3{color:var(--navy);margin:0 0 8px;font-size:1.13rem}.card p{color:var(--muted);margin:7px 0}
+.tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}.tag{background:var(--pale);color:#075b9b;padding:4px 9px;border-radius:30px;font-size:.76rem;font-weight:700}
+.skillgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.skill{background:white;border:1px solid var(--line);border-radius:12px;padding:18px}.skill h3{margin:0 0 6px;color:var(--navy);font-size:1rem}.skill p{margin:0;color:var(--muted)}
+.timeline{display:grid;gap:14px}.timeline .card{border-left:4px solid var(--blue)}.when{font-size:.82rem;color:var(--blue);font-weight:700}
+ul{padding-left:21px}li{margin:0 0 12px}li strong{color:var(--navy)}
+.contact{background:var(--navy);color:white}.contact h2{color:white}.contact p{color:#d5e7f5}.contact a{color:var(--cyan);overflow-wrap:anywhere}
+footer{text-align:center;padding:22px;color:var(--muted);font-size:.85rem}
+@media(max-width:740px){.links{display:none}.grid,.skillgrid{grid-template-columns:1fr}.hero{padding:65px 0}section{padding:46px 0}}
+</style></head><body>
+<header><div class="wrap"><nav><a class="brand" href="#home">BV<span>.</span></a><div class="links"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap"><div class="eyebrow">Developer Portfolio · Hackathon Profile</div><h1>Bevara Vaishawli</h1>
+<p>Information Technology undergraduate with a strong foundation in Java, data structures, databases and problem solving. Interested in building practical software solutions and learning through collaborative innovation.</p>
+<div class="actions"><a class="btn primary" href="#projects">Explore my projects</a><a class="btn" href="Bevara_Vaishawli_Hackathon_Portfolio.pdf" download>Download PDF portfolio</a></div>
+<div class="meta"><span>Vishnu Institute of Technology · 2024–2028</span><a href="mailto:bevaravaishu22@gmail.com">bevaravaishu22@gmail.com</a><a href="tel:9182540192">9182540192</a><a href="https://linkedin.com/in/bevara-vaishawli-bb907b368" target="_blank" rel="noopener">LinkedIn</a></div></div></section>
+<section id="about"><div class="wrap"><div class="kicker">01 / Profile</div><h2>Curious about building useful technology.</h2><p class="intro">Motivated Information Technology undergraduate with fundamentals in C, Java, Data Structures &amp; Algorithms and Database Management Systems. Proficient in SQL, with a keen interest in problem solving and software development. Currently pursuing a B.Tech at Vishnu Institute of Technology with a CGPA of 9.11.</p></div></section>
+<section class="alt" id="projects"><div class="wrap"><div class="kicker">02 / Selected work</div><h2>Projects</h2><div class="grid">
+<article class="card"><h3>SmartStock – Smart Inventory and Demand Management System</h3><p>Developed an inventory management system to track products, suppliers, warehouses, purchases, sales and real-time stock levels. Added demand prediction logic using past sales data, smart reorder recommendations and dashboards for stock alerts, low-stock warnings and purchase suggestions.</p><div class="tags"><span class="tag">Inventory management</span><span class="tag">Demand prediction</span><span class="tag">Dashboards</span></div></article>
+<article class="card"><h3>Fraud Investigation Assistant</h3><p>Developed an investigation tool for a bank’s fraud desk to analyse customer transaction histories. Applied rule-based detection for unusually large transfers, multiple payments to new payees and odd-hours transactions. Compared current activity with past behaviour and produced traceable reports for reviewer assessment without directly claiming fraud.</p><div class="tags"><span class="tag">Transaction analysis</span><span class="tag">Rule-based detection</span><span class="tag">Investigation reports</span></div></article>
+</div></div></section>
+<section id="skills"><div class="wrap"><div class="kicker">03 / Toolkit</div><h2>Technical skills</h2><div class="skillgrid">
+<div class="skill"><h3>Programming</h3><p>Java, C</p></div><div class="skill"><h3>Web technologies</h3><p>HTML, CSS</p></div><div class="skill"><h3>Database</h3><p>SQL, JDBC, MySQL</p></div><div class="skill"><h3>Core concepts</h3><p>DBMS, Data Structures &amp; Algorithms, Problem Solving, OOP</p></div><div class="skill"><h3>Development</h3><p>SDLC</p></div><div class="skill"><h3>Tools &amp; Big Data</h3><p>GitHub, PySpark</p></div>
+</div></div></section>
+<section class="alt" id="experience"><div class="wrap"><div class="kicker">04 / Experience</div><h2>Internships &amp; achievements</h2><div class="timeline">
+<div class="card"><div class="when">AICTE Online Internship Program</div><h3>Java Full Stack Intern</h3><p>Developed a full-stack web application using Java and Spring Boot. Learned frontend-backend connectivity and deployment basics.</p></div>
+<div class="card"><div class="when">AICTE Online Internship Program</div><h3>Data Structures &amp; Algorithms</h3><p>Learned arrays, linked lists, stacks, queues and trees; improved time-complexity skills.</p></div>
+<div class="card"><div class="when">Cognifyz Technologies</div><h3>Web Development Intern</h3><p>Completed a web development internship.</p></div></div>
+<h3 style="color:var(--navy);margin:28px 0 10px">Hackathons &amp; accomplishments</h3><ul>
+<li>Participated in <strong>Smart India Hackathon (SIH)</strong>, <strong>Spark Tank Hackathon</strong> and <strong>Abhinava Hackathon</strong>.</li>
+<li>Solved <strong>50+ problems in Java on LeetCode</strong>.</li>
+<li>Organized a Maths Day event at college and coordinated the team for successful execution.</li>
+<li>Certified as <strong>Oracle Agentic AI Certified Foundation Associate</strong>.</li>
+<li>Completed three AICTE-certified internships in Java, Data Structures and Algorithms, and Full Stack Software Testing and Automation Engineering.</li></ul>
+</div></section>
+<section><div class="wrap"><div class="kicker">05 / Education</div><h2>Academic background</h2><div class="grid">
+<div class="card"><h3>Vishnu Institute of Technology, Bhimavaram</h3><p>B.Tech in Information Technology · 2024–2028</p><p><strong>CGPA: 9.11</strong></p></div>
+<div class="card"><h3>Samsidh International School, Narsapur</h3><p>Class 12 – MPC · 2022–2024</p><p><strong>Percentage: 79%</strong></p></div>
+<div class="card"><h3>Samsidh International School, Narsapur</h3><p>Class 10 – CBSE · 2021–2022</p><p><strong>Percentage: 75%</strong></p></div>
+</div></div></section>
+<section class="contact" id="contact"><div class="wrap"><div class="kicker">06 / Contact</div><h2>Let’s connect and create.</h2><p>Open to learning, collaborating and contributing to technology projects and hackathon teams.</p><p><a href="mailto:bevaravaishu22@gmail.com">bevaravaishu22@gmail.com</a> · <a href="tel:9182540192">9182540192</a></p><p><a href="https://linkedin.com/in/bevara-vaishawli-bb907b368" target="_blank" rel="noopener">LinkedIn profile</a></p></div></section>
+</main><footer>© 2026 Bevara Vaishawli · Portfolio content based on the supplied resume.</footer></body></html>
